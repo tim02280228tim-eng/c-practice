@@ -4,5 +4,7 @@ reverse_digits_print
 sizeof_types
 number_bases
 char_and_string
+student_scores_query
+student_scores_rank
 *.o
 *.exe

@@ -19,3 +19,5 @@ jobs:
           ./sizeof_types
           ./number_bases
           ./char_and_string
+          printf '100\n80\n70\n90\n85\n73\n75\n83\n92\n2\n' | ./student_scores_query
+          printf '100\n80\n70\n90\n85\n73\n75\n83\n99\n' | ./student_scores_rank
