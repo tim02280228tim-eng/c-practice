@@ -19,3 +19,8 @@ jobs:
           ./sizeof_types
           ./number_bases
           ./char_and_string
+          printf '100\n80\n70\n90\n85\n73\n75\n83\n92\n2\n' | ./student_scores_query
+          printf '100\n80\n70\n90\n85\n73\n75\n83\n99\n' | ./student_scores_rank
+          printf '1\n3\n5\n-1\n5\n' | ./array_search
+          printf '10\n3\n5\n7\n-1\n8\n' | ./array_search
+          printf '王老大\n02-2600-0001\nY\n王老二\n02-2600-0002\nY\n王老三\n02-2600-0003\nY\n王老四\n02-2600-0004\nY\n王老五\n02-2600-0005\nY\n王老六\n02-2600-0006\nN\n' | ./phone_book_last5
