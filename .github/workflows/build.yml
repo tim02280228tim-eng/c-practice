@@ -24,3 +24,4 @@ jobs:
           printf '1\n3\n5\n-1\n5\n' | ./array_search
           printf '10\n3\n5\n7\n-1\n8\n' | ./array_search
           printf '王老大\n02-2600-0001\nY\n王老二\n02-2600-0002\nY\n王老三\n02-2600-0003\nY\n王老四\n02-2600-0004\nY\n王老五\n02-2600-0005\nY\n王老六\n02-2600-0006\nN\n' | ./phone_book_last5
+          printf 'r\nR\nx\nq\n' | ./four_dice

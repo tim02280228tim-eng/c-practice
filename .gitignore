@@ -8,5 +8,6 @@ student_scores_query
 student_scores_rank
 array_search
 phone_book_last5
+four_dice
 *.o
 *.exe
